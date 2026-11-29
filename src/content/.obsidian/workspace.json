@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/mc/index.md",
+                "file": "posts/nop/index.md",
                 "mode": "source",
                 "source": false
               },
@@ -190,10 +190,12 @@
   },
   "active": "927ae66059846c04",
   "lastOpenFiles": [
+    "posts/mc/index.md",
+    "posts/nop/index.md",
+    "posts/nop",
     "posts/nothing/index.md",
     "posts/osu!/index.md",
     "posts/qy/index.md",
-    "posts/mc/index.md",
     "Pasted image 20261124050147.png",
     "Pasted image 20261124045749.png",
     "mcfm.png",
