@@ -7,11 +7,11 @@ const postsCollection = defineCollection({
 		updated: z.date().optional(),
 		draft: z.boolean().optional().default(false),
 		description: z.string().nullable().optional().default(""),
-		image: z.string().optional().default(""),
-		tags: z.array(z.string()).optional().default([]),
+		image: z.string().nullable().optional().transform((v) => v ?? ""),
+		tags: z.array(z.string()).nullable().optional().transform((v) => v ?? []),
 		category: z.string().optional().nullable().default(""),
-		lang: z.string().optional().default(""),
-		alias: z.string().optional(),
+		lang: z.string().nullable().optional().transform((v) => v ?? ""),
+		alias: z.string().nullable().optional().transform((v) => v ?? undefined),
 
 		/* For internal use */
 		prevTitle: z.string().default(""),
