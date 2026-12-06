@@ -16,11 +16,12 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 简单来说机械动力(Create)的开发组因为精力问题维护的版本只有1.20.1和1.21.1
 现代的Minecraft版本中移植工作是玩家社区自发完成的，其中NeoForge的维护者是[BugsGify](https://www.curseforge.com/members/bugsgify/projects) 但是因为精力问题他所维护的附属模组只有 柴油动力（Diesel Generators） 太空探索（Ad Astra）等几个。
 <img src="https://box.pgntgz.org/posts/mc/Pasted%20image%2020261124050147.webp" alt="Pasted image 20261124050147.png" style="width: 40%; height: auto; display: block; margin: 0 auto;" />
-<center>*他的主页*</center>
+<center><em>他的主页</em></center>
 
 但我自己很想玩火炮学（Create Big Cannons）热力学（Thermodynamica）这几个扩展mod但都没有这个版本的适配。因为我就利用多余的额度vibe coding做了这些mod的**Minecraft26.2+NeoForge适配**。我本身的目的是为了帮忙建服务器，所以也顺便移植了一些其他多人的有趣的mod（toneko 和 JustARod BTW，他们有点轻微的NSFW）。
 <img src="https://box.pgntgz.org/posts/mc/mcfm.webp" alt="mcfm.png" style="width: 70%; height: auto; display: block; margin: 0 auto;" />
-<center>*示意图*</center>
+<center><em>示意图</em></center>
+
 值得注意的我自己的几轮debug，直到这个版本 **我游玩中他们都是可用状态**，没有让我值得注意的重大bug。但我并不能保证这些mod 100%的完成，也不能保证长期的维护他们，选择公开只是因为移植的过程挺复杂的说实话所以我不想让别人再重新造轮子。而且因为我实在没有精力移植庞大的瓦尔基里（Valkyrien Skies），所以我只能选择把**相关的内容阉割掉了**，所以他们可能并不完整。
 
 ## 发布
@@ -65,7 +66,7 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 >     
 >     .minecraft/config/ad-astra-adapted/external-assets/adastra-1.21.1-1.16.24-neoforge.jar
 >     
-> - **非 PrismLauncher 补充：
+> - **非 PrismLauncher 补充：**
 >     - `Ad Astra` 需要读取原版 `1.21.1` 的双层刷怪蛋贴图。如果你和我一样用PrismLauncher 它会自动识别本地库，**如果你用的是 HMCL /  FCL 等其他启动器**，请将自己游戏库里的 **Minecraft `1.21.1` 原版客户端 `.jar`**（通常在 `.minecraft/versions/1.21.1/1.21.1.jar`）也复制一份放进同一个目录：
 >         
 >         text
@@ -84,7 +85,7 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 >     
 >     .minecraft/resourcepacks/cta-0.5.5.jar
 >     
-> - **启用方法**：进游戏 →\rightarrow→ **选项** →\rightarrow→ **资源包**，把 `cta-0.5.5.jar` 移到右侧“已选”列表（如果弹出“为旧版本制作”的红色提示，直接点**“是”强制启用**即可）。
+> - **启用方法**：进游戏 →\rightarrow→ **选项** →\rightarrow→ **资源包**，把 `cta-0.5.5.jar` 移到右侧“已选”列表（如果弹出“为旧版本制作”的红色提示，直接点 **“是”强制启用** 即可）。
 
 
 顺便放一份这次移植的所有mod的列表，BTW整合包中的`Create: Adapted` + `Create Diesel Generators: Adapted`原本有JEI崩溃问题，我进行了一些小修补，如果你玩原版与其搭配的话可能会有这个问题，或者他们的上游可能也修复了我也不知道
