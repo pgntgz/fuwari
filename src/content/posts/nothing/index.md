@@ -123,18 +123,19 @@ users.users.<你的用户名>.extraGroups = [ "adbusers" ];
 **我遇到过这种情况最后方法是装个可以开adb的recovery然后`adb shell content insert --uri
 content://settings/secure --bind name:s:user_setup_complete --bind value:s:1`就好了**
 
-**\**首先检查连接并确保 
+**首先检查连接并确保 
 [[#手机端准备|\#手机端准备]]已经完成
 连接PC一般会出现一个ADB授权弹窗，允许你的设备调试**
 
-**
 ![image](https://box.pgntgz.org/posts/nothing/ADB1.avif)
- 然后测试连接`adb devices`
-返回设备信息就可以下一步重启`adb reboot bootloader 正常就会进fastboot 运行解锁命令`fastboot flashing
-unlock 这时候会出现下面的画面 
+
+**然后测试连接`adb devices`
+返回设备信息就可以下一步重启`adb reboot bootloader` 正常就会进fastboot 运行解锁命令`fastboot flashing
+unlock` 这时候会出现下面的画面**
+
 ![image](https://box.pgntgz.org/posts/nothing/bl.avif)
- 图
-：BL解锁页面 ⚠️解锁会清除数据，请确定重要内容的备份 接下来****
+
+**图：BL解锁页面 ⚠️解锁会清除数据，请确定重要内容的备份 接下来**
 
 - **使用 音量键 切换选项。**
 - **选择 "UNLOCK THE BOOTLOADER"。**
@@ -144,8 +145,8 @@ unlock 这时候会出现下面的画面
 
 ## 获取ROOT
 
-[nothing档案馆](https://github.com/spike0en/nothing_archive)**\**
-接下来是获取root，你可以选择喜欢的root管理器目前的主流有两个管理器分支 这些在中文互联网就讨论比较多了，我就简单带过了****
+**[nothing档案馆](https://github.com/spike0en/nothing_archive)**
+**接下来是获取root，你可以选择喜欢的root管理器目前的主流有两个管理器分支 这些在中文互联网就讨论比较多了，我就简单带过了**
 
 1.  **Magisk
     GPL-3.0开源，老牌root管理器，资源丰富，体系成熟，不过隐藏效果更糟糕。主要贡献者是roc人吳泓霖，目前好像进google了有点幽默，Magis
@@ -160,26 +161,22 @@ unlock 这时候会出现下面的画面
 [nothing档案馆](https://github.com/spike0en/nothing_archive)
 这里收录了几乎所有nothing机器root需要的资源，以我的3A为例，在设置>关于本机>nothing os>找到你的小版本号**
 
-**\** 
 ![image](https://box.pgntgz.org/posts/nothing/bbh.webp)
- \****
 
 ### 获取boot文件
 
-**\**接下来在[nothing档案馆](https://github.com/spike0en/nothing_archive)
-下拉到下载区找到对应版本的 OTA Images 
+**接下来在[nothing档案馆](https://github.com/spike0en/nothing_archive)
+下拉到下载区找到对应版本的 OTA Images**
 ![image](https://box.pgntgz.org/posts/nothing/xz.webp)
-**
 
 **下载大概30m的boot就可以了，比如我的 
 [Asteroids_B4.0-260225-1824-image-boot.7z](https://github.com/spike0en/nothing_archive/releases/download/Asteroids_B4.0-260225-1824/Asteroids_B4.0-260225-1824-image-boot.7z)
-解压缩会得到 
+解压缩会得到**
 ![image](https://box.pgntgz.org/posts/nothing/bo.webp)
-**
 
 **我们要的就是init_boot.img,貌似不少较老的设备都是boot.img,市面上的教程大多都是boot.img区别就是`init_boot`：存放的是
 Generic Kernel Image (GKI) 的 ramdisk（KernelSU 通常修补这里）。`boot`：存放的是 内核镜像 (kernel)
-本身。****
+本身。**
 
 **我第一次也是看教程刷入boot.img结果就是没有用，这算是一个小坑。**
 
@@ -272,6 +269,6 @@ LSP有许多各种模块，我自己也打了不少，挡个闪照，改个图�
 [来源](https://commons.wikimedia.org/wiki/File:Nothing-Tokyo-2024-04-18_092.jpg)
 使用 CC 4.0发布，所以我标注来源后可以使用它**
 
-**[^1]: 来源;[环球网 2021-01-](https://m.huanqiu.com/article/41ge6BOWV5y) 
-[27](https://m.huanqiu.com/article/41ge6BOWV5y)，这一部分是通用的**
+[^1]: 来源;[环球网 2021-01-](https://m.huanqiu.com/article/41ge6BOWV5y) 
+[27](https://m.huanqiu.com/article/41ge6BOWV5y)，这一部分是通用的
 

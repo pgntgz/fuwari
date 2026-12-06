@@ -29,19 +29,18 @@ image: https://box.pgntgz.org/posts/bil/-9lddQkk6-ewcxK10T3cSr0-k8.avif
 
 
 ## 选择之道
-**下面到正文了，就又可以开扯了
+**下面到正文了，就又可以开扯了**
 
 ### 为何选择
 
 1.  **广告，其实要盈利是很正常的事情，BUT这不是无休止广告的理由 
     [duckduck这类企业说明了不收集用户隐私卖广告不冲突，甚至更有效](https://duckduckgo.com/duckduckgo-help-pages/company/how-duckduckgo-makes-money)
-    ，再看看B站的呢？*哦，对了，如果你看习惯了YT湾友视频，把系统语言调整为中文繁体，广告基本就全没了。***
-2.  **\**\*内广， 
-    [^1](https://zh.wikipedia.org/wiki/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E6%8A%95%E8%B5%84%E5%88%97%E8%A1%A8)***
+    ，再看看B站的呢？<em>哦，对了，如果你看习惯了YT湾友视频，把系统语言调整为中文繁体，广告基本就全没了。</em>**
+2.  **内广， 
+    [^1](https://zh.wikipedia.org/wiki/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E6%8A%95%E8%B5%84%E5%88%97%E8%A1%A8)**
 
     
-    **叔叔把钱全拿去投资傻卵二次元手游了，B服游戏靠用户体量疯狂增值的同时，B站的创作收入降到主流平台最低。只导致不想饿死只能商业化，现在随便找一个10m分钟以上的视频，必有商单。我喜欢的UP做的长视频就算了， 完全不认识甚至做短视频的ylg都打内广——一堆不到一分钟的AI农场也打内广属实幽默了    
-    \****
+    **叔叔把钱全拿去投资傻卵二次元手游了，B服游戏靠用户体量疯狂增值的同时，B站的创作收入降到主流平台最低。只导致不想饿死只能商业化，现在随便找一个10m分钟以上的视频，必有商单。我喜欢的UP做的长视频就算了， 完全不认识甚至做短视频的ylg都打内广——一堆不到一分钟的AI农场也打内广属实幽默了**
 
 3.  **算法
     ，web和app不是一套推荐算法，我感觉app推荐明显更弱智，网页端几乎找不到音乐之外的3分钟下视频。还有b站在某版本后就彻底砍掉了完全无审查弹幕。诚然
@@ -65,8 +64,6 @@ image: https://box.pgntgz.org/posts/bil/-9lddQkk6-ewcxK10T3cSr0-k8.avif
 
 ### 白B
 
-***\* *
-
 ![image](https://box.pgntgz.org/posts/bil/photo_2026-05-23_19-18-32.avif)
 
 #### 介绍
@@ -85,7 +82,7 @@ image: https://box.pgntgz.org/posts/bil/-9lddQkk6-ewcxK10T3cSr0-k8.avif
 1.  **良好，基本去除广告**
 2.  **无**
 3.  **没有，且有短视频模式**
-4.  **原版UI 
+4.  **原版UI**
 
 负面：
 - **CDN抽风**
@@ -109,7 +106,7 @@ image: https://box.pgntgz.org/posts/bil/-9lddQkk6-ewcxK10T3cSr0-k8.avif
 **使用 Flutter 开发的 BiliBili 第三方客户端**
 
 **包名com.guozhigq.pilipala 链接： 
-[github发布](https://github.com/guozhigq/pilipala/releases/tag/v1.0.27.**0402**) 
+[github发布](https://github.com/guozhigq/pilipala/releases/tag/v1.0.27.0402) 
 [网站](https://pilipala.life/)**
 
 #### 评测
@@ -124,8 +121,8 @@ image: https://box.pgntgz.org/posts/bil/-9lddQkk6-ewcxK10T3cSr0-k8.avif
 - **CDN抽风**
 - **“继承弹幕”——上个视频的弹幕继续显示**
 - **版本混乱——f-d google play github各上各的**
-- [SponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)**\**
-  接入有问题，提前跳转。甚至插件贡献榜第一叫这个。不过piliplus貌似已经修好了但pilpala貌似还是这样**
+- **[SponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)**
+  **接入有问题，提前跳转。甚至插件贡献榜第一叫这个。不过piliplus貌似已经修好了但pilpala貌似还是这样**
 
   ![image](https://box.pgntgz.org/posts/bil/screenshot-2026-05-24_16.25.51.webp)  
 
@@ -243,7 +240,7 @@ Glass设计我不是很喜欢。哪怕可以在外观设置上改成安卓原生
 
 **至于叔叔呢，B站是知乎后国内最佳的创作者平台，靠优秀创作者狠狠引流给傻卵子二次元手游一面把创作激励砍的。甚至在不走YT模式下盈利了都。另一面，不走yt模式，结果就是平台不走作者走，在随便找一个10m分钟以上的视频，必有商单。甚至短视频差不多了，闲鱼，得物，爱回收，神奇小鹿，按摩枕，鱼油..........总有一款是适合你的。以至于SponsorBlock唯一外视频平台的分支就是SponsorBlock for Bilibili。**
 
-*\*另一面B站的技术迭代也是堪忧，APP没有MD3啥的兼容就算了，你能想象“最强年轻人平台”web端的黑夜模式甚至今年才出而且写稿子时还是“内测”有钱搞什么ai总结和同声字幕没钱加点码率&多发激励。***
+**另一面B站的技术迭代也是堪忧，APP没有MD3啥的兼容就算了，你能想象“最强年轻人平台”web端的黑夜模式甚至今年才出而且写稿子时还是“内测”有钱搞什么ai总结和同声字幕没钱加点码率&多发激励。**
 
 
 

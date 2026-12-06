@@ -74,12 +74,14 @@ Google在更新中直接砍掉了 `webRequest` 的修改功能，换成了 **`de
 
 #### FIrefox呢？
 首先mozilla就宣布Firefox对MV2的支持将是不限期的。
-![Pasted image 20260711013342.png](https://box.pgntgz.org/posts/v3/Pasted%20image%2020260711013342.webp)<center>*图：firefox不会放弃MV2*</center>
+![Pasted image 20260711013342.png](https://box.pgntgz.org/posts/v3/Pasted%20image%2020260711013342.webp)
+<center><em>图：firefox不会放弃MV2</em></center>
+
 当然mozilla从网景的打不过我开源重组为mozilla，到也是今天身经百战了，网景发布时Google都没成立，在做浏览器你Google才是too young,too simple的。mozilla怎么会不知道MV2不如MV3？mozilla2022年就支持了MV3。**而mozilla版本的MV3不会干掉UBO**
 
 mozilla做的极其简单，把`webRequest` API加回来不就行了。于是UBO就又活了，就这么简单。Firefox和所有以Gecko为上游的浏览器都会支持MV2且哪怕MV2真的停止了支持，UBO可以不阉割的过渡到MV3。而Firefox的插件支持依然优秀，firefox of Android甚至有专用的插件体系，并且支持UBO。而mozilla的MV3运行到现在依然好好的，加回`webRequest` API完全不影响MV3。
 
-所有我认为善意解读，是不生效的对于Google来说，它明白这么做会怎么样，但Google还是砍掉了`webRequest` API**这就是在技术进步中夹带私货。
+所有我认为善意解读，是不生效的对于Google来说，它明白这么做会怎么样，但Google还是砍掉了`webRequest` API **这就是在技术进步中夹带私货。**
 
 #### 这么做的影响
 Google的行为导致所有依赖Chromium的下游浏览器都必须跟着当太监，无论是单独留下MV2，还是复刻mozilla在Gecko的行为都需要更改Chromium源代码，这需要巨大的精力。尤其对于很多一人计划，几乎不可能。

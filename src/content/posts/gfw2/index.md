@@ -64,7 +64,8 @@ GFW的维护需要政府实打实的雇佣专业的网络安全团队盯着识�
 
 SS逐渐被GFW识别，开发者breakwa11主张通过复杂的“混淆（OBFS）”来对抗 GFW，clowwindy不同意他坚持SS要轻量。结果就是breakwa11 fork了ShadowsocksR。
 ![Pasted image 20260801162235](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801162235.webp)
-<center>*breakwa11的推特*</center>
+<center><em>breakwa11的推特</em></center>
+
 fork是开源常事，本来没啥，不过幽默的是breakwa11直接无视了Shadowsocks是GPLv3授权的，SSR用了SS就必须也用GPLv3公开源代码，开始早期breakwa11只发布SSR的二进制。到后面被指责是偷窃代码才开源。
 
 SSR的技术上一样争议不断——SSR 引入了混淆功能，试图将流量伪装成普通网页访问被很多人认为是画蛇添足，反而更容易被GFW通过机器学习识别。反倒是大量被用于欺骗运营商免流量这种不道德的用途。
@@ -82,7 +83,7 @@ SS而后各种的代理协议和客户端涌现，基本有了现在的雏形。
 
 
 ![Pasted image 20260727213633 w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260727213633.webp)
-<center>*SS客户端LOGO*</center>
+<center><em>SS客户端LOGO</em></center>
 
 [^4]周恩来曾说：“中央政治局的中央政治就是处理好毛主席、林副主席、江青同志的关系”
 
@@ -93,12 +94,14 @@ SS之后各种优秀的代理客服端层出不穷。
 
 2015年的发起的project V带来了大名鼎鼎的V2Ray和VMess系列协议。
 ![Pasted image 20260727214323](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260727214323.webp)
-<center>*V2ray*</center>
+<center><em>V2ray</em></center>
+
 V2ray有两次重要的转折，[^5]分别是2019年创始人Victoria Raymond失联导致主仓库因为权限问题无法正常维护，创建了**V2Fly** 承担项目维护。（改名的只有github仓库，所以以下仍叫V2ray）
 #### 开源肥皂剧
 更著名是2020 年，开发者 **RPRX** 在 V2Ray 中推出了革命性的增强版传输协议 **XTLS**。XTLS的问题是RPRX因为讨厌自己的软件被魔改坑钱自己写了个协议分发XTLS也就是**XTLS-1.0 许可证**。该许可证带有“禁止用于商业滥用/限制某些行为”和“”的附加条款，而无论[^6]FSF和OSI都禁止这么做。
 ![Pasted image 20260801142419](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801142419.webp)
-<center>*OSI的标准*</center>
+<center><em>OSI的标准</em></center>
+
 [^7]这导致V2ray负责Debian维护的rogers0不干了，请求RPRX更换符合OSI标准的许可证，因为这会导致Debian拒绝接着合并有不自由的XTLS的V2ray到自己的主仓库——Debian仓库有软件必须符合开源标准的原则：
 
 > Dear maintainer, 尊敬的维护者，
@@ -133,11 +136,13 @@ Roger 收到
 结果就是RPRX一时的嘴快犯了社区的众怒，虽然大多数看热闹的人无所谓普遍更支持RPRX。甚至已经有人奇异搞笑的要把Debian的人打为间谍了。
 
 ![Pasted image 20260731203254](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260731203254.webp)
-<center>*按5%的指标抓间谍！*</center>
+<center><em>按5%的指标抓间谍！</em></center>
+
 但是说到底客观上**模糊不清的许可证问题对于V2ray的开发工作是颗大雷**，最终V2ray维护者们还是经过投票确认XTLS不符合V2ray承诺遵守的MIT协议，并在V2ray-core 4.33.0版本移除了XTLS。RPRX则带着XTLS自己建立了project X。
 
 ![Xray w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801142627.webp)
-<center>*project X*</center>
+<center><em>project X</em></center>
+
 不过幽默的是RPRX后续还是妥协了，还是在project X把许可证换成了符合OSI标准的MPL-2.0。大批GUI客户端这才开始放心的把内核换成更优秀的X-core，XTLS的优秀特性至此才真正面向大众。X-core逐渐取代V2ray成为V2ray系主流。
 
 不过这场肥皂剧的的确确导致了开源社群的无法弥合的撕裂，比如说至今Debian主仓库只有V2ray没有X-core——至今无人愿意担任X-core在debian的维护者。且分家之后无论V2ray还是Xray都在逐渐式微，作为后起之秀的Clash凭借简单的特性逐渐取代其在客户端的地位，V2ray和Xray主要面向服务端，在sing-box之后两者的服务端也在收缩。
@@ -146,7 +151,8 @@ Roger 收到
 ### Clash
 而大家熟悉的GO写成的“小猫咪”Clash于 2018 年前后在 GitHub 上开源。在V2ray的分裂中Clash依靠简单稳定的特性迅速崛起，一路高歌猛进长期是最受欢迎的代理核心。
 ![Pasted image 20260727214354 w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260727214354.webp)
-<center>*clash*</center>
+<center><em>clash</em></center>
+
 Clash的开发中没有发生许可证的闹剧，早期Clash是MIT后面换了GPL。不过Clash同样遭遇过这样的悲剧——Clash删库
 
 相比V2ray分裂Clash经历的删库时间更加著名。不过相对V2ray，Clash删库事件更加简单，是一出**三人成虎的闹剧**
@@ -155,7 +161,7 @@ Clash的开发中没有发生许可证的闹剧，早期Clash是MIT后面换了G
 
 本来其实伤害不是很大，毕竟Clash核心正常维护就好，CFW本来就是完成状态的，开源软件嘛，库没了代码有人备份就没事，只要后续有人接手继续合并新特性就没事，而且就是没人接手CFW也就是少了个客户端。
 ![Pasted image 20260801143322](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801143322.webp)
-<center>*CFW*</center>
+<center><em>CFW</em></center>
 
 不过幽默的是大伙分不清GUI客户端和核心开始疯狂的恐慌。笔者亲历了哪一个时期，基本就是一群炒作狗在墙内疯狂散布Clash完蛋的消息，不明觉厉的人根本分不清CFW和clash核心的区别,不管墙内还是数码文盲的墙外社区（推特）开始疯狂的焦虑。
 
@@ -177,7 +183,7 @@ sing-box的作者nekohasekai曾做过大名鼎鼎的SagerNet，可能是觉得�
 
 sing-box有优秀的节点兼容性，在服务端大火了一把。sing-box普及是在Clash遭遇大洪水后的事情。
 ![Pasted image 20260727214425 w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260727214425.webp)
-<center>*sing-box*</center>
+<center><em>sing-box</em></center>
 
 nekohasekai本人简直就是劳模,他的github绿墙简直是在cos地铁的马赛克墙。加上来自著名的艺术家アボガド6的头像其主页的感觉强烈的克制感。事实上这种风格延续在了其开发的项目中。
 ![Pasted image 20260801115253](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801115253.webp)
@@ -185,7 +191,7 @@ sing-box采用了严格的GPLv3，这导致使用的客户端必须自己也用G
 
 他一人维护了原生的Android，IOS，MAC，[^11]就在最近7月14号他还搞定了Windows客户端。而且nekohasekai的前端水平一样无可挑剔的完美。就拿Android版本说，sing-box-for-android不但是极其现代的MD3应用，还支持了ROOT增强抗检测能力，成功上架了最开源洁癖的f-droid的主仓库，市面仅此一家属于是。
 ![Pasted image 20260801150000 w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801150000.webp)
-<center>*Sing-box安卓客户端*</center>
+<center><em>Sing-box安卓客户端</em></center>
 
 nekohasekai一样无法免俗的有争议——他对代码貌似有近乎偏执的执着，sing-box最受争议的就是sing-box一直在优化性能和追求新的功能但没有考虑用户体验。sing-box对配置文件JOSN的语法偏执的严格，并且语法规范变化极快，很少机场愿意维护适用于sing-box最新版本的配置文件，使用sing-box需要用户自己改JOSN，这大概也是sing-box客户端那么完美还是不流行的原因。
 
@@ -193,7 +199,7 @@ nekohasekai引发最大的吵架是[^12]Xray呼吁不要用sing-box，因为neko
 
 不过令人感叹的是SagerNet项目被nekohasekai交给MatsuriDayo和其他维护者组成Matsuri，Matsuri后来有衍生出nekoray和nekobox，慢慢的neoray停止维护......nekohasekai意外又不意外的促成了sing-box目前最受欢迎的客户端——nekobox。
 ![Pasted image 20260801145457 w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260801145457.webp)
-<center>*NEKOBOX*</center>
+<center><em>NEKOBOX</em></center>
 
 nekobox的配置比sing-box好写点，nekobox兼容旧的sing-box语法，同时有sing-box内核强大的支持使得其的表现优于Clash和V2ray系的软件。nekobox目前是sing-box最受欢迎的客户端。
 
@@ -219,11 +225,13 @@ nekobox的配置比sing-box好写点，nekobox兼容旧的sing-box语法，同�
 
 这类软件在商业化上比较奇特，有的卖的死贵，往往很烂的线路和更低的自由度可以卖的比中端机场贵，比如大名鼎鼎的快连。本质是在打信息差。
 ![Pasted image 20260728142946 w-30%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260728142946.webp)
-<center>*快连LOGO*</center>
+<center><em>快连LOGO</em></center>
+
 而有的额度又很慷慨，当然表面的理由是广告收入——不过大家都知道的就是**广告那点收入怎么可能可以覆盖运营成本**，很明显的他们是在卖用户的资讯,也就是钓鱼VPN，其中最著名的就是老王VPN。也就X上的傻逼会在这种原则性问题上吵，[^13]全中国团队运营，没有交流组，不可以导出配置，看NSFW没事，翻墙爱党没事，上敏感网站秒抓。**不是厂商把你的日志卖了还能怎么回事啊？**
 
 ![Pasted image 20260728144808 w-50%](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260728144808.webp)
-<center>*操你妈，我翻墙是看黄的*</center>
+<center><em>操你妈，我翻墙是看黄的</em></center>
+
 我在我之前做的[隐私卡](https://yinsi.pgntgz.org/create) 中总结为类快连和类老王。
 
 不过其实谁也别笑话说，大多数中国人的的一步大概都是这一类。这类提供商往往“贴心”的做了BING甚至百度的SEO，笔者买的第一次为VPN付款也是。当时是30多一个月不限量（但其实节点限速严重，不过笔者那时候也不懂就是了）
@@ -235,7 +243,8 @@ nekobox的配置比sing-box好写点，nekobox兼容旧的sing-box语法，同�
 
 机场这是个俗称，机场鱼龙混杂没有统一标准，面板一般是开源的Xboard和SSPanel-UIM改的，我认为一个代理服务商被认定为是机场的核心要素就是其售卖的是可拉取的配置文件
 ![Pasted image 20260731120118](https://box.pgntgz.org/posts/gfw2/Pasted%20image%2020260731120118.webp)
-<center>*SSPanel-Uim*</center>
+<center><em>SSPanel-Uim</em></center>
+
 机场一般售卖配置文件，提供下载配置的URL，一般还会提供QRcode和分应用特化配置链接方便导入。当然有的也会做一个简易的一键使用客户端。不过配置是URL分发才是机场的特点，因为这给用户有很大的自由度，比如选择自己喜欢的代理客服端，比如魔改配置。所以机场和商业VPN有着本质的区别。
 
 因为用户的代理应用是来自第三方的开源软件。机场服务商没法监控用户的具体行为，服务商只能拿到自己经手的链接日志由此大大保障了用户的隐私。不过既然用了人家的机器产生的链接日志肯定是有的。不过风险比商业VPN小多了就是
@@ -307,7 +316,7 @@ nekobox的配置比sing-box好写点，nekobox兼容旧的sing-box语法，同�
 	
 	然后就有个人过来，非说我改了协议。
 	
-	**这个项目中有 Go 的 BSD 只是按要求附带，LICENSE 文件才是本项目的协议，从一开始就不是 BSD............（省略）
+	**这个项目中有 Go 的 BSD 只是按要求附带，LICENSE 文件才是本项目的协议，从一开始就不是 BSD............（省略）**
 	
 	**先说我的认知**：我是 windows 用户，对 linux 的使用几乎仅限于服务器，从不用 linux 当桌面，**用包管理器也只是拉取编译好的二进制**
 	
