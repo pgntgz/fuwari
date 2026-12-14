@@ -29,7 +29,7 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 
 我的服务器的**整合包也顺便弄了一份发布在这里**
 
-这是一份机械动力为主要玩法的26.2整合包，包含72份模组启用68份。这里边同时涵盖了其他常用mod，导入安装就能获得很棒的游戏体验。如果你考虑直接打开即玩的话可以直接下载这个
+这是一份机械动力为主要玩法的26.2整合包，包含89份模组（含无尽贪婪 Re:Avaritia、CustomSkinLoader 万用皮肤补丁等常用与扩展模组）。导入安装就能获得很棒的游戏体验。如果你考虑直接打开即玩的话可以直接下载这个
 整合包。
 
 [Google 硬碟](https://drive.google.com/file/d/1FkwLoiWZIldQYVU1oSTqzzTGBXA-dULm/view?usp=drive_link)
@@ -100,3 +100,5 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 |  6  | 机械动力：坦克扩展（Create Tank Additions）                      | GPLv3  | All Rights Reserved（保留所有权利） | https://github.com/Tribulla/CTA                                       |
 |  7  | 成为猫娘（toNeko）                                          | GPLv3  |            GPLv3            | https://github.com/CSneko/toNeko                                      |
 |  8  | 末地烛（JustARod）                                         | GPLv3  |            GPLv3            | https://github.com/CSneko/JustARod                                    |
+|  9  | 无尽贪婪重制版（Re:Avaritia）                                   |  MIT   |             MIT             | https://github.com/Nova-Committee/Re-Avaritia                         |
+| 10  | 鞘翅纹饰（Elytra Trims，含骄傲旗鞘翅特性与汉化）                       | LGPLv3 |           LGPLv3            | https://codeberg.org/KikuGie/elytra-trims                             |
