@@ -30,7 +30,7 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 
 我的服务器的**整合包也顺便弄了一份发布在这里**
 
-这是一份机械动力为主要玩法的26.2整合包，包含89份模组。
+这是一份机械动力为主要玩法的26.2整合包，包含102份模组。
 
 一个比较杂的整合包，里边包含了大多数生存需要用到的辅助mod，为了有一个终极目标吃东西所以我还加了一个无尽贪婪，当然这不是纯爽包啊，因为游戏主要玩法是机械动力我并没有加等价交换。
 
@@ -109,3 +109,19 @@ image: https://box.pgntgz.org/posts/mc/mcfm.webp
 |  8  | 末地烛（JustARod）                                         | GPLv3  |            GPLv3            | https://github.com/CSneko/JustARod                                    |
 |  9  | 无尽贪婪重制版（Re:Avaritia）                                   |  MIT   |             MIT             | https://github.com/Nova-Committee/Re-Avaritia                         |
 | 10  | 鞘翅纹饰（Elytra Trims，含骄傲旗鞘翅特性与汉化）                       | LGPLv3 |           LGPLv3            | https://codeberg.org/KikuGie/elytra-trims                             |
+
+### 后续新增模组
+
+- 暮色森林（Twilight Forest）
+- 突变怪物（Mutant Monsters）
+- 灾厄入侵（Illager Invasion）
+- 穿甲掠夺者（Illagers Wear Armor）
+- 掠夺与村庄（Takes a Pillage）
+- 武装村民（Millager）
+- 精英怪（Champions-Unofficial）
+- 建筑法杖（Building Wands）
+- 精致存储（Sophisticated Storage）
+- 沉浸式飞机（Immersive Aircraft）
+- 更多飞机（Man of Many Planes）
+- 前置：`Architectury API`
+- 整合包微调与汉化补充：`pgntgz_tweaks`
