@@ -15,7 +15,9 @@ image: https://box.pgntgz.org/posts/minzhu/cover.webp
 emmm....把该放的东西都放上去因为暂时没精力写文章所以具体的就以后再写啦。
 ## 在线观看（YouTube）
 
-上了再放啊
+- YouTube 完整版（1080p + 同步声部卷帘 + 史料评注 + 独立 CC 字幕）：[https://www.youtube.com/watch?v=2aGKP0nEaOM](https://www.youtube.com/watch?v=2aGKP0nEaOM)
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; border-radius: 12px;" src="https://www.youtube.com/embed/2aGKP0nEaOM" title="《民主大合唱》(1946) 全七乐章复原" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ## 资源下载与工程归档
 
