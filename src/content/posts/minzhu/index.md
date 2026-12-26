@@ -1,7 +1,7 @@
 ---
 title: 用gemini-neon和开源歌声合成复原 1946《民主大合唱》
 published: 2026-12-26
-draft: true
+draft: false
 description: 马思聪作曲、端木蕻良作词的 1946 年七乐章合唱套曲《民主大合唱》（Op. 19）SVS 声学示范复原与资源归档。
 category: 发布
 tags:
