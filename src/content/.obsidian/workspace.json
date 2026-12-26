@@ -13,9 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/jg/index.md",
+                "file": "posts/minzhu/index.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "index"
@@ -190,12 +193,16 @@
   },
   "active": "927ae66059846c04",
   "lastOpenFiles": [
+    "posts/bil/index.md",
+    "posts/qy/index.md",
+    "posts/jg/index.md",
+    "posts/minzhu/index.md",
+    "posts/minzhu",
     "Pasted image 20261222193953.png",
     "Pasted image 20261222193943.png",
     "posts/mc/index.md",
     "posts/xm/index.md",
     "posts/v3/index.md",
-    "posts/qy/index.md",
     "posts/shur/index.md",
     "posts/nop/index.md",
     "posts/fy/index.md",
@@ -218,12 +225,9 @@
     "Pasted image 20261124045749.png",
     "mcfm.png",
     "posts/root/index.md",
-    "posts/bil/index.md",
     "posts/gfw2/index.md",
-    "posts/jg/index.md",
     "posts/mc",
     "未命名",
-    "Pasted image 20261112222936.png",
     "2026-09-10.md",
     "pjsk.pgntgz.org.md",
     "spec/about.md",
