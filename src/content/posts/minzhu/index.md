@@ -32,7 +32,6 @@ emmm....把该放的东西都放上去因为暂时没精力写文章所以具体
 
 ## 工具链与致谢链接
 
-- 开源工具链仓库（可选）：`[填入 GitHub 仓库链接]`
 - 歌声合成引擎：[OpenUtau](https://www.openutau.com/)（MIT）
 - 合唱声库：`Vocal: CHiAKi (DiffSinger)` v1.8.3（[官方下载与規約](https://chiaki.ch)）
 - 字体：[更纱黑体 Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic)（OFL-1.1）
@@ -41,6 +40,7 @@ emmm....把该放的东西都放上去因为暂时没精力写文章所以具体
 
 ## 版权与善意下架说明
 
+我不声张关于此的任何版权，如你是版权方或者继承者，对此作品有任何异议欢迎联系我进行删除或者更改。
 
 - 联系邮箱：[2f4fsi1g6@mozmail.com](mailto:2f4fsi1g6@mozmail.com)
 - Matrix:`@pgntgz:tchncs.de`
